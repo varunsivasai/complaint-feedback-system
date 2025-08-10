@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ai.zencoder.plugin.chat.index">
+    <option name="activeChatId" value="7df22a9e-87f7-47d1-963b-54a0586d5d3e" />
+    <option name="chatMetadata" value="{&quot;7df22a9e-87f7-47d1-963b-54a0586d5d3e&quot;:{&quot;id&quot;:&quot;7df22a9e-87f7-47d1-963b-54a0586d5d3e&quot;,&quot;title&quot;:&quot;check the print satements&quot;,&quot;createdAt&quot;:1754832951653,&quot;updatedAt&quot;:1754832987596,&quot;isAgent&quot;:true,&quot;messageCount&quot;:2,&quot;lastMessagePreview&quot;:&quot;Could not establish websocket connection. Please try again later.&quot;}}" />
+  </component>
+</project>

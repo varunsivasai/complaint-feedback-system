@@ -1,0 +1,61 @@
+{
+    "checksum": "e201bd4719d9c9065168b065048eda97f9dd3c147b8b5bebc2db7d37f4624d52",
+    "data": {
+    "id": "7df22a9e-87f7-47d1-963b-54a0586d5d3e",
+    "createdAt": 1754832951653,
+    "updatedAt": 1754832987596,
+    "title": "check the print satements",
+    "messages": [
+        {
+            "id": "9dfa98f3-e528-41f0-b48b-c1a89f20f6cc",
+            "role": "user",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "check the print satements"
+                }
+            ],
+            "context": {
+                "codebaseEnabled": false
+            },
+            "createdAt": 1754832951669,
+            "isInternal": false,
+            "rawContent": {
+                "type": "doc",
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "check the print satements"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "autoAppliedRules": []
+        },
+        {
+            "id": "8c6eeccb-11f5-48b0-ab81-0e3851f7866d",
+            "role": "system",
+            "content": [
+                {
+                    "type": "errorText",
+                    "text": "Could not establish websocket connection. Please try again later.",
+                    "allowRegenerate": true
+                }
+            ],
+            "createdAt": 1754832987596,
+            "isInternal": false
+        }
+    ],
+    "isAgent": true,
+    "isCustomAgent": false,
+    "isUnitTestsAgent": false,
+    "isE2EAgent": false,
+    "isQnaAgent": false,
+    "isRepoInfoAgent": false,
+    "autoApply": false
+}
+}
